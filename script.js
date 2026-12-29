@@ -1,6 +1,3 @@
-
-/* FORTUNE COLLECTION */
-
 const fortunes = {
 
     en: [
@@ -69,9 +66,6 @@ const fortunes = {
 ]
 };
 
-
-/* LANGUAGE NAMES */
-
 const languageNames = {
     en: "English",
     it: "Italiano",
@@ -79,9 +73,6 @@ const languageNames = {
     de: "Deutsch",
     es: "Español"
 };
-
-
-/* HTML ELEMENTS */
 
 const cookie = document.getElementById("cookie");
 const hint = document.getElementById("hint");
@@ -96,14 +87,8 @@ const openButton = document.getElementById("openButton");
 const againButton = document.getElementById("againButton");
 const copyButton = document.getElementById("copyButton");
 
-
-/* CURRENT FORTUNE */
-
 let currentFortune = "";
 let lastFortune = "";
-
-
-/* OPEN COOKIE */
 
 function openCookie() {
 
@@ -146,9 +131,6 @@ function openCookie() {
 
 }
 
-
-/* RESET COOKIE */
-
 function resetCookie() {
 
     cookie.classList.remove("opened");
@@ -166,9 +148,6 @@ function resetCookie() {
 
 }
 
-
-/* BUTTON EVENTS */
-
 openButton.addEventListener("click", openCookie);
 
 
@@ -182,9 +161,6 @@ againButton.addEventListener("click", () => {
 
 
 language.addEventListener("change", resetCookie);
-
-
-/* COPY FORTUNE */
 
 copyButton.addEventListener("click", async () => {
 
