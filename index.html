@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>2027</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main>
+
+        <section class="intro">
+
+            <p class="eyebrow">
+                A LITTLE MAGIC FOR THE YEAR AHEAD
+            </p>
+
+            <h1>
+                A little fortune<br>
+                for you <span>♡</span>
+            </h1>
+
+            <p class="description">
+                New year, new beginnings.<br>
+                Let's see what the universe has to say.
+            </p>
+
+        </section>
+
+
+        <section class="cookie-area">
+
+            <div class="sparkle sparkle-one">✦</div>
+            <div class="sparkle sparkle-two">✧</div>
+            <div class="sparkle sparkle-three">✦</div>
+
+            <div class="cookie" id="cookie">
+
+                <div class="cookie-half left"></div>
+                <div class="cookie-half right"></div>
+                <div class="cookie-paper"></div>
+
+            </div>
+
+            <p class="cookie-hint" id="hint">
+                Your fortune is waiting...
+            </p>
+
+            <div class="fortune-card" id="fortuneCard">
+
+                <p class="fortune-label">
+                    ✦ YOUR 2027 FORTUNE ✦
+                </p>
+
+                <p class="fortune-text" id="fortuneText"></p>
+
+                <p class="fortune-language" id="fortuneLanguage"></p>
+
+            </div>
+
+        </section>
+
+
+        <section class="controls">
+
+            <label for="language">
+                CHOOSE YOUR LANGUAGE
+            </label>
+
+            <select id="language">
+
+                <option value="en">English</option>
+                <option value="it">Italiano</option>
+                <option value="fr">Français</option>
+                <option value="de">Deutsch</option>
+                <option value="es">Español</option>
+
+
+            </select>
+
+            <button id="openButton">
+                Open your fortune
+            </button>
+
+            <button id="againButton" class="secondary" hidden>
+                Try another cookie ↻
+            </button>
+
+            <button id="copyButton" class="copy" hidden>
+                Copy my fortune ♡
+            </button>
+
+        </section>
+
+    </main>
+<script src="script.js"></script>
+
+</body>
+</html>

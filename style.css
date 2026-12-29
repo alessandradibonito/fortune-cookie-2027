@@ -1,0 +1,415 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fbf5eb;
+    color: #49372e;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+    padding: 25px 25px 15px;
+    text-align: center;
+}
+
+
+/* INTRODUCTION */
+
+.eyebrow {
+    color: #b47d59;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 65px);
+    line-height: 1.12;
+    font-weight: 600;
+}
+
+h1 span {
+    color: #d98f91;
+}
+
+.description {
+    margin-top: 20px;
+    color: #947f70;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+/* FORTUNE COOKIE */
+
+.cookie-area {
+    position: relative;
+    margin: 28px auto 15px;
+    min-height: 160px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cookie {
+    position: relative;
+    width: 130px;
+    height: 100px;
+    transition: transform 0.6s ease;
+}
+
+.cookie-half {
+    position: absolute;
+    width: 65px;
+    height: 80px;
+
+    background: linear-gradient(
+        135deg,
+        #eab96f,
+        #bd793c
+    );
+
+    border: 2px solid #b8753e;
+    top: 10px;
+
+    box-shadow: 0 8px 15px #8f633b22;
+}
+
+.left {
+    left: 3px;
+    border-radius: 80% 20% 65% 35%;
+    transform: rotate(-15deg);
+}
+
+.right {
+    right: 3px;
+    border-radius: 20% 80% 35% 65%;
+    transform: rotate(15deg);
+}
+
+.cookie-paper {
+    position: absolute;
+    width: 10px;
+    height: 65px;
+    background: #fff3dc;
+
+    left: 60px;
+    top: 18px;
+
+    transform: rotate(5deg);
+    border-radius: 4px;
+}
+
+
+/* COOKIE ANIMATION */
+
+.cookie.opened .left {
+    transform: translate(-45px, -15px) rotate(-35deg);
+}
+
+.cookie.opened .right {
+    transform: translate(45px, -15px) rotate(35deg);
+}
+
+.cookie.opened .cookie-paper {
+    transform: translateY(-30px) scale(1.3);
+}
+
+
+/* COOKIE HINT */
+
+.cookie-hint {
+    margin-top: 18px;
+    color: #aa8871;
+    font-size: 16px;
+    transition: opacity 0.3s;
+}
+
+
+/* DECORATIVE SPARKLES */
+
+.sparkle {
+    position: absolute;
+    color: #d99a77;
+    font-size: 25px;
+
+    animation: twinkle 2s infinite alternate;
+}
+
+.sparkle-one {
+    top: 5px;
+    left: 20%;
+}
+
+.sparkle-two {
+    top: 30px;
+    right: 20%;
+    animation-delay: 0.5s;
+}
+
+.sparkle-three {
+    bottom: 30px;
+    left: 25%;
+    animation-delay: 1s;
+}
+
+@keyframes twinkle {
+
+    from {
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+
+/* FORTUNE MESSAGE */
+
+.fortune-card {
+    display: none;
+
+    background: #fffaf2;
+    border: 1px solid #ead9c5;
+    border-radius: 18px;
+
+    padding: 18px 22px;
+    max-width: 400px;
+    width: 100%;
+
+    margin: 18px auto 0;
+
+    box-shadow: 0 10px 30px #80604412;
+
+    animation: appear 0.6s ease;
+}
+
+.fortune-card.visible {
+    display: block;
+}
+
+.fortune-label {
+    color: #bd8860;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.fortune-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.fortune-language {
+    color: #b68b73;
+    font-size: 10px;
+    margin-top: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* BUTTONS AND CONTROLS */
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 11px;
+
+    margin-top: 18px;
+}
+
+.controls label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a38b79;
+}
+
+select {
+    padding: 11px 25px;
+
+    border: 1px solid #e6d5c3;
+    background: #fffaf2;
+    border-radius: 25px;
+
+    color: #594537;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button {
+    border: none;
+    background: #b77c52;
+    color: white;
+
+    padding: 14px 36px;
+    border-radius: 30px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #96603d;
+    transform: translateY(-2px);
+}
+
+button.secondary,
+button.copy {
+    background: transparent;
+    border: 1px solid #d6b99f;
+    color: #8d6245;
+}
+
+button.secondary:hover,
+button.copy:hover {
+    background: #f0e5d7;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 500px) {
+
+    main {
+        padding: 20px 18px 12px;
+    }
+
+    .eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .cookie-area {
+        margin-top: 22px;
+    }
+
+    .fortune-text {
+        font-size: 19px;
+    }
+}
+
+
+/* SHORT SCREENS */
+
+@media (max-height: 750px) {
+
+    main {
+        padding-top: 12px;
+        padding-bottom: 8px;
+    }
+
+    .eyebrow {
+        margin-bottom: 10px;
+    }
+
+    h1 {
+        font-size: clamp(38px, 6vw, 52px);
+    }
+
+    .description {
+        margin-top: 12px;
+        font-size: 15px;
+    }
+
+    .cookie-area {
+        margin-top: 15px;
+        margin-bottom: 8px;
+        min-height: 135px;
+    }
+
+    .cookie {
+        transform: scale(0.85);
+    }
+
+    .cookie-hint {
+        margin-top: 8px;
+    }
+
+    .fortune-card {
+        margin-top: 10px;
+        padding: 12px 18px;
+    }
+
+    .fortune-text {
+        font-size: 19px;
+    }
+
+    .controls {
+        margin-top: 10px;
+        gap: 8px;
+    }
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
