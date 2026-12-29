@@ -1,6 +1,4 @@
 
-/* GENERAL SETTINGS */
-
 * {
     margin: 0;
     padding: 0;
@@ -30,9 +28,6 @@ main {
     text-align: center;
 }
 
-
-/* INTRODUCTION */
-
 .eyebrow {
     color: #b47d59;
     font-size: 13px;
@@ -59,9 +54,6 @@ h1 span {
     line-height: 1.8;
     font-size: 17px;
 }
-
-
-/* FORTUNE COOKIE */
 
 .cookie-area {
     position: relative;
@@ -124,8 +116,6 @@ h1 span {
 }
 
 
-/* COOKIE ANIMATION */
-
 .cookie.opened .left {
     transform: translate(-45px, -15px) rotate(-35deg);
 }
@@ -138,18 +128,12 @@ h1 span {
     transform: translateY(-30px) scale(1.3);
 }
 
-
-/* COOKIE HINT */
-
 .cookie-hint {
     margin-top: 18px;
     color: #aa8871;
     font-size: 16px;
     transition: opacity 0.3s;
 }
-
-
-/* DECORATIVE SPARKLES */
 
 .sparkle {
     position: absolute;
@@ -188,9 +172,6 @@ h1 span {
         transform: scale(1.2);
     }
 }
-
-
-/* FORTUNE MESSAGE */
 
 .fortune-card {
     display: none;
@@ -247,9 +228,6 @@ h1 span {
         transform: translateY(0);
     }
 }
-
-
-/* BUTTONS AND CONTROLS */
 
 .controls {
     display: flex;
@@ -316,9 +294,6 @@ button.copy:hover {
 }
 
 
-
-/* RESPONSIVE DESIGN */
-
 @media (max-width: 500px) {
 
     main {
@@ -346,9 +321,6 @@ button.copy:hover {
         font-size: 19px;
     }
 }
-
-
-/* SHORT SCREENS */
 
 @media (max-height: 750px) {
 
@@ -398,9 +370,6 @@ button.copy:hover {
         gap: 8px;
     }
 }
-
-
-/* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
 
