@@ -1,8 +1,12 @@
-🥠 The Fortune Cookie | 2027
+**🥠 The Fortune Cookie 2027**
 
 The Fortune Cookie is a small interactive web project created to celebrate the beginning of 2027 with a little inspiration and positivity.
 
 Open your virtual fortune cookie and discover a random message for the year ahead!
+
+## Preview
+
+![Fortune Cookie](images/fortune_cookie_2027.png)
 
 ## Features
 
